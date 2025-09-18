@@ -1,0 +1,27 @@
+.Perfil{
+    background-color: rgb(255, 246, 246);
+    border-radius: 15px;
+    width: 300px;
+    margin-left: 500px;
+    border-style: solid;
+    color: crimson;
+
+}
+
+.name{
+    color: crimson;
+}
+
+.curtir{
+    background-color: rgb(255, 0, 0);
+    color: azure;
+}
+
+.denunciar{
+    background-color: rgb(49, 80, 255);
+    color: rgb(255, 255, 255);
+}
+
+.lgnd{
+    color: black;
+}
